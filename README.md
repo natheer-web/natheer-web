@@ -25,15 +25,11 @@
 
 ## 🛠️ الأدوات والتقنيات
 
-<table>
-  <tr>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/kali-linux.png" alt="Kali Linux" width="40" height="40" /><br />Kali Linux</td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/cisco.png" alt="Cisco" width="40" height="40" /><br />Cisco</td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/python.png" alt="Python" width="40" height="40" /><br />Python</td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/bash.png" alt="Bash" width="40" height="40" /><br />Bash</td>
-    <td align="center" width="96"><img src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/main/icons/arduino.png" alt="Arduino" width="40" height="40" /><br />Arduino / ESP32</td>
-  </tr>
-</table>
+[![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kali-linux&logoColor=white)](https://www.kali.org/)
+[![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)](https://www.cisco.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Arduino](https://img.shields.io/badge/Arduino__ESP32-00979D?style=flat-square&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 
 ## 🎯 مجالات التركيز
 
@@ -45,7 +41,9 @@
 ## 📈 إحصائيات GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=natheer-web&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://img.shields.io/github/repos/natheer-web?style=flat-square&label=Repositories&color=2E7D32" alt="Repositories" />
+  <img src="https://img.shields.io/github/followers/natheer-web?style=flat-square&label=Followers&color=0088CC" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/natheer-web?style=flat-square&label=Stars&color=d2884c" alt="Stars" />
 </p>
 
 ---
