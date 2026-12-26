@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/natheer-web/oranium-news-v1/main/logo.JPG" alt="أورانيوم نيوز" width="88" height="88" />
+<img src="https://oranium-news.vercel.app/logo.webp" alt="أورانيوم نيوز" width="88" height="88" />
 
 # نذير العبادي · Natheer Albadi
 
